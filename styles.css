@@ -18,6 +18,7 @@
 }
 
 html {
+  overflow-x: clip;
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
 }
@@ -78,6 +79,7 @@ a:focus-visible {
 
 .simbolos {
   position: absolute;
+  left: 0;
 }
 
 .topo {
@@ -289,6 +291,10 @@ a:focus-visible {
   max-width: 46ch;
 }
 
+main {
+  overflow-x: clip;
+}
+
 .temas {
   padding: var(--bloco) 0;
 }
@@ -296,6 +302,10 @@ a:focus-visible {
 .temas h2,
 .lista-temas {
   margin-inline: var(--lateral);
+}
+
+.maos {
+  overflow: hidden;
 }
 
 .maos img {
